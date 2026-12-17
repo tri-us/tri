@@ -134,7 +134,7 @@ export const TEAM: TeamMember[] = [
     name: "Petar Vujović",
     url: "https://www.petarvujovic.com",
     background:
-      "Founding engineer and tech lead at Nitro Labs, where he builds Termina, a platform for replaying and simulating Solana's history. Previously Taiko and NEAR Protocol. Designs and reviews everything Tri ships.",
+      "Founding engineer and tech lead at Nitro Labs, where he builds Termina, a platform for replaying and simulating Solana's history. Previously Taiko and NEAR Protocol.",
   },
   {
     role: "Software Engineer",
