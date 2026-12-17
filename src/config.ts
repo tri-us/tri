@@ -137,12 +137,16 @@ export const TEAM: TeamMember[] = [
       "Founding engineer and tech lead at Nitro Labs, where he builds Termina, a platform for replaying and simulating Solana's history. Previously Taiko and NEAR Protocol. Designs and reviews everything Tri ships.",
   },
   {
-    role: "Engineer",
-    background: "Has shipped NEAR and Templar Protocol work alongside Petar.",
+    role: "Software Engineer",
+    name: "Luka",
+    background:
+      "Background in full-stack development and blockchain infrastructure. Experienced in building decentralized applications and backend systems with Rust.",
   },
   {
-    role: "Technical writer",
-    background: "Has written technical documentation for NEAR.",
+    role: "Technical Writer & Client Relations",
+    name: "Vladana Vujović",
+    background:
+      "Previously wrote technical documentation for NEAR. Brings extensive experience in technical support, customer relations and product onboarding.",
   },
 ];
 
